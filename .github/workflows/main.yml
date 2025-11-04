@@ -1,0 +1,20 @@
+ Open-source data visualization tool.
+ Used for monitoring and observability.
+ Supports multiple data sources Prometheus, Elasticsearch, etc.).
+ Creates dynamic dashboards.
+ Real-time data visualization.
+ Flexible panel options (graphs, tables, heatmaps).
+ Alerting support.
+ Annotation and event marking.
+ User management and permissions.
+ Plugin architecture for extensibility.
+ Supports variables for dashboard customization.
+ Can be installed on-premise or used as SaaS.
+ Integrates with alerting systems.
+ Supports data transformation.
+ Enables sharing and collaboration.
+ Powerful query editor.
+ Supports templating and repeat panels.
+ Provides API access.
+ Allows custom plugins.
+ Widely used in DevOps and cloud-native environments
